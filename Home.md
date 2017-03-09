@@ -13,7 +13,7 @@ Motor control testing using STMicroelectronics EVAL-VNH5019-P1. This project is 
 
 ### Pinout configuration
 
-![](http://i.imgur.com/qQuxbEj.jpg)
+![](http://i.imgur.com/AMfC7UL.jpg)
 
 * DIR_UP: INA signal
 * DIR_DWN: INB signal
